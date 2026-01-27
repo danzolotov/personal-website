@@ -43,8 +43,7 @@ body {
   background-color: #bbb;
 }
 
-.card::after {
-  content: "© 2026 Dan Zolotov";
+.copyright {
   position: absolute;
   bottom: 12px;
   left: 0;
@@ -114,7 +113,7 @@ body {
   color: #ffffff;
   text-decoration: none;
   border-radius: 12px;
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 500;
   transition:
     background-color 0.2s ease,
