@@ -3,6 +3,8 @@
   --github-hover: #232925;
   --linkedin-main: #0a66c2;
   --linkedin-hover: #004182;
+  --cv-main: #2d8a5b;
+  --cv-hover: #1e6b45;
 }
 
 * {
@@ -132,6 +134,11 @@ body {
 .btn-github {
   --btn-main: var(--github-main);
   --btn-hover: var(--github-hover);
+}
+
+.btn-cv {
+  --btn-main: var(--cv-main);
+  --btn-hover: var(--cv-hover);
 }
 
 .btn svg {
